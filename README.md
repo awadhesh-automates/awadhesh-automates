@@ -1,16 +1,18 @@
-## Hi there 👋
+## Hi, I'm Awadhesh 👋
 
-<!--
-**kumarawadhesh7488-hue/kumarawadhesh7488-hue** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build practical automations with **n8n**, AI agents and APIs, focused on small businesses like clinics and shops.
 
-Here are some ideas to get you started:
+### What I build
+- WhatsApp follow-ups and appointment reminders
+- Lead capture into Google Sheets
+- AI agents and voice bots
+- API and webhook integrations
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Stack
+n8n · LLMs · Google Sheets · WhatsApp API · Webhooks · REST APIs
+
+### Workflows
+Example n8n workflows: https://github.com/kumarawadhesh7488-hue/n8n-workflows
+
+### Connect
+LinkedIn: https://www.linkedin.com/in/awadhesh-kumar-79a160456
