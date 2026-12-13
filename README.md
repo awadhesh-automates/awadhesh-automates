@@ -12,7 +12,7 @@ I build practical automations with **n8n**, AI agents and APIs, focused on small
 n8n · LLMs · Google Sheets · WhatsApp API · Webhooks · REST APIs
 
 ### Workflows
-Example n8n workflows: https://github.com/kumarawadhesh7488-hue/n8n-workflows
+Example n8n workflows: https://github.com/awadhesh-automates/n8n-workflows
 
 ### Connect
 LinkedIn: https://www.linkedin.com/in/awadhesh-kumar-79a160456
