@@ -15,4 +15,4 @@ n8n · LLMs · Google Sheets · WhatsApp API · Webhooks · REST APIs
 Example n8n workflows: https://github.com/awadhesh-automates/n8n-workflows
 
 ### Connect
-LinkedIn: https://www.linkedin.com/in/awadhesh-kumar-79a160456
+LinkedIn: https://www.linkedin.com/in/awadhesh-automates
